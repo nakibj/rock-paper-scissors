@@ -1,0 +1,117 @@
+*{
+    font-family: cursive;
+}
+
+body{
+    margin: 0;
+}
+
+.container{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    height: 100vh;
+}
+
+.options{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+button{
+    border: 2px solid black;
+    color: white;
+    background-color: rgb(146, 213, 191);
+}
+#play{
+    height: 200px;
+    width: 200px;
+    font-size: 80px;
+    border-radius: 50px;
+}
+
+button:hover{
+    filter: brightness(1.15);
+}
+button:active{
+    filter: brightness(0.85);
+    transform: scale(0.85);
+}
+
+.rockButton{
+    font-size: 15px;
+    text-align: center;
+    height: 100px;
+    width: 100px;
+    border-radius: 12px;
+
+}
+.paperButton{
+    font-size: 15px;
+    text-align: center;
+    border-radius: 12px;
+    
+}
+.scissorButton{
+    font-size: 15px;
+    text-align: center;
+    border-radius: 12px;
+    
+}
+
+.result{
+    font-size: 100px;
+}
+
+.floatShake {
+  animation: floatShake 0.4s ease-in-out infinite;
+}
+
+@keyframes floatShake {
+  0% {
+    transform: translateY(0) rotate(0deg);
+  }
+  25% {
+    transform: translateY(-10px) rotate(2deg);
+  }
+  50% {
+    transform: translateY(-20px) rotate(-2deg);
+  }
+  75% {
+    transform: translateY(-10px) rotate(2deg);
+  }
+  100% {
+    transform: translateY(0) rotate(0deg);
+  }
+}
+
+
+img{
+    max-height: 400px;
+    width: auto;
+}
+
+.endOfGame{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.winOrLose{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#playAgain{
+    height: 50px;
+    width: 300px;
+    border-radius: 20px;
+    font-size: 30px;
+}
+
+.vs{
+    font-size: 80px;
+}
